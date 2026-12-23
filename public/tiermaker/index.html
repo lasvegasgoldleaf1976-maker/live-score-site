@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TierMaker · 观演评分</title>
+  <link rel="stylesheet" href="/tiermaker/tiermaker.css">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <span class="brand-mark">TM</span>
+      <span class="brand-name">TIERMAKER</span>
+      <span class="brand-sub">观演评分 · 插件版</span>
+    </div>
+    <nav class="topnav" aria-label="页面导航">
+      <a class="topnav-active" href="#tier-section">Tier List</a>
+      <a href="#score-plugin">观演评分插件</a>
+      <a href="/">← 观演评分网站</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="tier-section" id="tier-section" aria-label="等级表">
+      <div class="sec-head">
+        <div>
+          <h1 class="sec-title">Tier List</h1>
+          <p class="sec-sub">把候选演出拖进你心中的等级 —— 再到下方「观演评分」插件里，用 7 个维度给它打分。</p>
+        </div>
+        <button id="tier-reset" class="ghost-btn" type="button">清空等级</button>
+      </div>
+      <div id="tierlist" class="tierlist" aria-label="等级表"></div>
+      <div class="pool-head">
+        候选演出池 <span class="pool-hint">拖到等级行；点击已入级卡片可移除</span>
+      </div>
+      <div id="tier-pool" class="tier-pool"></div>
+    </section>
+
+    <section class="plugin-section" id="score-plugin" aria-label="插件区">
+      <div class="sec-head">
+        <div>
+          <h1 class="sec-title">插件 · 观演评分</h1>
+          <p class="sec-sub">由 <code>plugins/scoreboard</code> 插件提供：7 维度加权 · 现地 / 配信分开 · 可跳过维度 · 雷达图对比 · 全员实时平均</p>
+        </div>
+      </div>
+      <div id="plugin-mount"></div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    TierMaker · 观演评分插件版 · 评分数据保存在 <code>data/score-data.json</code>
+  </footer>
+
+  <script src="/tiermaker/tiermaker.js"></script>
+</body>
+</html>

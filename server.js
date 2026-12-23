@@ -222,6 +222,33 @@ const server = http.createServer(async (req, res) => {
       return;
     }
 
+    // TierMaker 宿主页的插件清单：观演评分插件（client 复用网站同一份 app.js）
+    if (pathname === "/api/plugins" && req.method === "GET") {
+      sendJson(res, 200, {
+        plugins: [
+          {
+            id: "scoreboard",
+            name: "观演评分",
+            version: "1.0.0",
+            description: "7 维度加权评分 · 现地 / 配信分开 · 可跳过维度 · 雷达图对比 · 全员实时平均",
+            client: "/plugins/scoreboard/client.js",
+            styles: "/plugins/scoreboard/client.css"
+          }
+        ]
+      });
+      return;
+    }
+
+    if (pathname === "/plugins/scoreboard/client.js" && req.method === "GET") {
+      serveFile(req, res, path.join(PUBLIC_DIR, "app.js"));
+      return;
+    }
+
+    if (pathname === "/plugins/scoreboard/client.css" && req.method === "GET") {
+      serveFile(req, res, path.join(PUBLIC_DIR, "app.css"));
+      return;
+    }
+
     if (pathname === "/api/scoreboard/snapshot" && req.method === "GET") {
       sendJson(res, 200, snapshot());
       return;
@@ -329,7 +356,13 @@ const server = http.createServer(async (req, res) => {
       return;
     }
 
+    if (pathname === "/tiermaker") {
+      res.writeHead(302, { Location: "/tiermaker/" });
+      res.end();
+      return;
+    }
     if (pathname === "/") pathname = "/index.html";
+    else if (pathname.endsWith("/")) pathname += "index.html";
     const filePath = resolveInside(PUBLIC_DIR, pathname.replace(/^\/+/, ""));
     if (!filePath) {
       sendText(res, 403, "Forbidden");

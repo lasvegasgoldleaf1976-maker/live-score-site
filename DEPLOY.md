@@ -20,6 +20,9 @@ public/app.js
 public/app.css
 public/site.css
 public/main.js
+public/tiermaker/index.html
+public/tiermaker/tiermaker.css
+public/tiermaker/tiermaker.js
 data/score-data.json
 test/scoring.test.js
 ```

@@ -86,6 +86,16 @@ cloudflared tunnel --url http://127.0.0.1:4180
 - 怎么打分（`#howto`）：4 步说明。
 - 关于（`#about`）：数据位置与说明。
 
+## TierMaker 插件内嵌版（/tiermaker/）
+
+`/tiermaker/` 是「用插件的模式内嵌到 TierMaker」的页面：
+
+- 上面是 TierMaker 等级表（S/A/B/C/D，拖拽候选演出卡片）
+- 下面 `#plugin-mount` 由「观演评分」插件挂载：宿主读 `GET /api/plugins` 的插件清单，
+  动态加载 `/plugins/scoreboard/client.js` + `client.css`，调用 `window.TierMakerPlugins.scoreboard.mount()`；
+- 插件与网站共用同一套 `/api/scoreboard/*` 数据（同一份平均分、同一 SSE 实时流）
+- 首页导航和 Hero 都有「TierMaker 插件版」入口
+
 ## 实时平均
 
 `GET /api/scoreboard/events`（SSE）：连接时推一份 `snapshot`，之后每次提交广播最新 `snapshot`；
@@ -115,6 +125,10 @@ score-site/
 │  ├─ app.js                # 评分界面（复用自 scoreboard 插件客户端）
 │  ├─ app.css
 │  └─ main.js               # 挂载 #app
+│  └─ tiermaker/             # TierMaker 插件内嵌版（/tiermaker/）
+│     ├─ index.html
+│     ├─ tiermaker.css
+│     └─ tiermaker.js        # 读 /api/plugins → 加载并挂载 scoreboard 插件
 ├─ data/score-data.json     # 3 个示例选项 + 9 条示例评分（可清空）
 ├─ test/scoring.test.js     # 8 个单元测试
 ├─ package.json

@@ -124,6 +124,17 @@ body {
   color: var(--muted);
 }
 
+.hero-link {
+  margin: 16px 0 0;
+}
+
+.hero-link a {
+  color: var(--accent);
+  font-weight: 700;
+  text-decoration: none;
+  border-bottom: 1px solid currentColor;
+}
+
 .site-section {
   padding: 26px 0 8px;
   border-top: 1px solid var(--line);

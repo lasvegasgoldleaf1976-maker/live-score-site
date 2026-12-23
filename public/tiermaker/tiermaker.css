@@ -1,0 +1,264 @@
+/* TierMaker 宿主页面 · 浅色纸张主题 */
+
+:root {
+  color-scheme: light;
+  --ink: #26231d;
+  --muted: #746e62;
+  --line: #d9d4c8;
+  --paper: #f3f1ea;
+  --card: #ffffff;
+  --accent: #d93b4f;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+}
+
+.topbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 28px;
+  background: #17161a;
+  color: #fff;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.brand-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 8px;
+  background: var(--accent);
+  color: #fff;
+  font-weight: 800;
+  font-size: 15px;
+  letter-spacing: 0.02em;
+}
+
+.brand-name {
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  font-size: 17px;
+}
+
+.brand-sub {
+  color: #b8b3a8;
+  font-size: 12px;
+  padding-left: 8px;
+  border-left: 1px solid #47443c;
+}
+
+.topnav {
+  display: flex;
+  gap: 16px;
+  font-size: 13px;
+  color: #b8b3a8;
+}
+
+.topnav a {
+  color: inherit;
+  text-decoration: none;
+}
+
+.topnav a:hover {
+  color: #fff;
+}
+
+.topnav-active {
+  color: #fff;
+  font-weight: 700;
+}
+
+main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 22px 24px 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 22px;
+}
+
+.sec-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 10px;
+}
+
+.sec-title {
+  margin: 0;
+  font-size: 22px;
+  letter-spacing: 0.02em;
+}
+
+.sec-sub {
+  margin: 4px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.sec-sub code,
+.foot code {
+  background: #eae6db;
+  border-radius: 4px;
+  padding: 0 4px;
+  font-size: 12px;
+}
+
+.ghost-btn {
+  font: inherit;
+  font-size: 12px;
+  color: var(--muted);
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  padding: 5px 12px;
+  cursor: pointer;
+}
+
+.ghost-btn:hover {
+  color: var(--ink);
+}
+
+.tierlist {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.tier-row {
+  display: flex;
+  min-height: 66px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.tier-label {
+  flex: none;
+  width: 68px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 28px;
+  font-weight: 800;
+  color: #2b2a26;
+}
+
+.tier-drop {
+  flex: 1;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 10px;
+  min-height: 60px;
+}
+
+.tier-drop.is-over {
+  outline: 2px dashed var(--accent);
+  outline-offset: -4px;
+  background: #fdf0f2;
+}
+
+.pool-head {
+  margin: 14px 0 6px;
+  font-weight: 700;
+  font-size: 13px;
+}
+
+.pool-hint {
+  font-weight: 400;
+  color: var(--muted);
+  font-size: 12px;
+  margin-left: 6px;
+}
+
+.tier-pool {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-height: 50px;
+  padding: 8px;
+  border: 1px dashed var(--line);
+  border-radius: 10px;
+  background: #fbfaf6;
+}
+
+.tier-card {
+  display: inline-flex;
+  align-items: center;
+  padding: 5px 12px;
+  border: 1px solid #c9c3b4;
+  border-radius: 999px;
+  background: #fff;
+  font-size: 13px;
+  cursor: grab;
+  user-select: none;
+  box-shadow: 0 1px 0 rgba(38, 35, 29, 0.05);
+}
+
+.tier-card:active {
+  cursor: grabbing;
+}
+
+.tier-card.is-assigned {
+  background: #fdf0f2;
+  border-color: #e6a5ae;
+}
+
+.plugin-section {
+  background: #fbfaf5;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 20px 22px;
+}
+
+.plugin-block + .plugin-block {
+  margin-top: 16px;
+}
+
+.foot {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px 30px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+@media (max-width: 720px) {
+  .topbar {
+    padding: 10px 14px;
+  }
+  .topnav {
+    display: none;
+  }
+  main {
+    padding: 16px 12px 30px;
+  }
+}

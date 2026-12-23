@@ -1,0 +1,15 @@
+{
+  "name": "live-score-site",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "观演评分 · 在线打分网站：7 维度加权评分，现地/配信分开，可跳过维度，雷达图对比，全员实时平均。",
+  "scripts": {
+    "start": "node server.js",
+    "start:lan": "node server.js --lan",
+    "test": "node test/scoring.test.js"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

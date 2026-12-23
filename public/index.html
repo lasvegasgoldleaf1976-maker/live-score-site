@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>观演评分 · 在线打分</title>
+  <meta name="description" content="观演评分：7 个维度加权、现地/配信分开、可跳过维度、雷达图对比、全员实时平均的在线打分网站。">
+  <link rel="stylesheet" href="/site.css">
+  <link rel="stylesheet" href="/app.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-logo" href="/">观演评分 <span>LIVE SCORE</span></a>
+    <nav class="site-nav" aria-label="页面导航">
+      <a href="#score">开始打分</a>
+      <a href="#howto">怎么打分</a>
+      <a href="#about">关于</a>
+    </nav>
+  </header>
+
+  <main class="site-main">
+    <section class="hero">
+      <p class="hero-kicker">ONLINE · LIVE SCORE</p>
+      <h1>给每一场演出<br>打一次认真的分。</h1>
+      <p class="hero-lede">
+        7 个维度加权评分，现地 / 配信分开，可跳过任意维度；所有人实时看到同一份平均分。
+      </p>
+      <div class="hero-chips" aria-label="功能">
+        <span>7 维度加权</span>
+        <span>现地 / 配信分开</span>
+        <span>可跳过维度</span>
+        <span>雷达图对比</span>
+        <span>全员实时平均</span>
+      </div>
+    </section>
+
+    <section id="score" class="site-section">
+      <div class="site-section-head">
+        <span class="sec-num">01</span>
+        <h2>开始打分</h2>
+        <p>选一场演出、选一个视角，给 7 个维度打分（不想评的维度直接勾「跳过」）。</p>
+      </div>
+      <div id="app" class="site-app"></div>
+    </section>
+
+    <section id="howto" class="site-section site-howto">
+      <div class="site-section-head">
+        <span class="sec-num">02</span>
+        <h2>怎么打分</h2>
+      </div>
+      <ol class="howto-list">
+        <li><b>选演出 + 模式</b><span>「现地」和「配信」是两套独立的评分，各算各的平均分。</span></li>
+        <li><b>7 个维度，0–10 分</b><span>演出编排 15% · 歌单 20% · 演出水平 20% · 活动氛围 15% · 舞台制作 10% · 现场体验 5% · 情感价值 15%。</span></li>
+        <li><b>不想评就跳过</b><span>跳过的维度不计分；总分按剩余维度的权重重新归一：Σ(得分×权重) ÷ Σ(已评权重)。</span></li>
+        <li><b>提交后看实时平均</b><span>所有在线的人立即看到同一份平均分，勾选 2–4 个系列还能叠加雷达图对比。</span></li>
+      </ol>
+    </section>
+  </main>
+
+  <footer id="about" class="site-footer">
+    <p>观演评分 · 在线打分 · 7 维度加权 · 现地 / 配信分开 · 可跳过 · 雷达图对比 · 实时平均</p>
+    <p class="site-footer-sub">所有评分保存在本机服务的数据文件中（score-site/data/score-data.json）；无需登录，同一地址的所有访问者看到同一份平均分。</p>
+  </footer>
+
+  <script src="/app.js"></script>
+  <script src="/main.js"></script>
+</body>
+</html>

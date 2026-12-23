@@ -1,0 +1,82 @@
+{
+  "version": 1,
+  "options": [
+    { "id": "opt-sample-a", "name": "示例演出 A · 东京场" },
+    { "id": "opt-sample-b", "name": "示例演出 B · 大阪场" },
+    { "id": "opt-sample-c", "name": "示例演出 C · 线上场" }
+  ],
+  "ballots": [
+    {
+      "id": "seed-1",
+      "optionId": "opt-sample-a",
+      "mode": "live",
+      "voter": "小周",
+      "createdAt": "2026-12-01T10:00:00.000Z",
+      "scores": { "arrangement": 8, "setlist": 9, "performance": 9, "atmosphere": 8, "stage": 7, "experience": 8, "emotion": 9 }
+    },
+    {
+      "id": "seed-2",
+      "optionId": "opt-sample-a",
+      "mode": "live",
+      "voter": "阿明",
+      "createdAt": "2026-12-01T10:05:00.000Z",
+      "scores": { "arrangement": 7, "setlist": 8, "performance": 8, "atmosphere": 9, "stage": null, "experience": null, "emotion": 8 }
+    },
+    {
+      "id": "seed-3",
+      "optionId": "opt-sample-a",
+      "mode": "stream",
+      "voter": "小周",
+      "createdAt": "2026-12-01T10:10:00.000Z",
+      "scores": { "arrangement": 6, "setlist": 7, "performance": 7, "atmosphere": 6, "stage": 6, "experience": 5, "emotion": 7 }
+    },
+    {
+      "id": "seed-4",
+      "optionId": "opt-sample-b",
+      "mode": "live",
+      "voter": "阿明",
+      "createdAt": "2026-12-01T10:15:00.000Z",
+      "scores": { "arrangement": 7, "setlist": 7, "performance": 8, "atmosphere": 8, "stage": 8, "experience": 7, "emotion": 8 }
+    },
+    {
+      "id": "seed-5",
+      "optionId": "opt-sample-b",
+      "mode": "live",
+      "voter": "Kuri",
+      "createdAt": "2026-12-01T10:20:00.000Z",
+      "scores": { "arrangement": 6, "setlist": 8, "performance": 7, "atmosphere": 7, "stage": 7, "experience": 6, "emotion": 8 }
+    },
+    {
+      "id": "seed-6",
+      "optionId": "opt-sample-b",
+      "mode": "stream",
+      "voter": "小周",
+      "createdAt": "2026-12-01T10:25:00.000Z",
+      "scores": { "arrangement": 5, "setlist": 6, "performance": 6, "atmosphere": 5, "stage": 6, "experience": 5, "emotion": 6 }
+    },
+    {
+      "id": "seed-7",
+      "optionId": "opt-sample-c",
+      "mode": "live",
+      "voter": "Kuri",
+      "createdAt": "2026-12-01T10:30:00.000Z",
+      "scores": { "arrangement": 6, "setlist": 7, "performance": 6, "atmosphere": 7, "stage": 5, "experience": 6, "emotion": 7 }
+    },
+    {
+      "id": "seed-8",
+      "optionId": "opt-sample-c",
+      "mode": "stream",
+      "voter": "阿明",
+      "createdAt": "2026-12-01T10:35:00.000Z",
+      "scores": { "arrangement": 7, "setlist": 8, "performance": 8, "atmosphere": 7, "stage": 7, "experience": 7, "emotion": 8 }
+    },
+    {
+      "id": "seed-9",
+      "optionId": "opt-sample-c",
+      "mode": "stream",
+      "voter": "小周",
+      "createdAt": "2026-12-01T10:40:00.000Z",
+      "scores": { "arrangement": 6, "setlist": 7, "performance": 7, "atmosphere": 6, "stage": 6, "experience": 6, "emotion": 7 }
+    }
+  ]
+}

@@ -1,0 +1,240 @@
+/* 观演评分 · 在线打分网站 —— 页面外壳样式 */
+
+:root {
+  color-scheme: light;
+  --ink: #26231d;
+  --muted: #6f695d;
+  --line: #d9d4c8;
+  --paper: #f2efe6;
+  --card: #ffffff;
+  --accent: #c62d43;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: "Segoe UI", "Microsoft YaHei", "PingFang SC", system-ui, sans-serif;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 20;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 28px;
+  background: rgba(23, 22, 26, 0.96);
+  color: #fff;
+  backdrop-filter: blur(6px);
+}
+
+.site-logo {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 8px;
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 800;
+  letter-spacing: 0.04em;
+}
+
+.site-logo span {
+  font-size: 10px;
+  letter-spacing: 0.2em;
+  color: #b8b3a8;
+  font-weight: 600;
+}
+
+.site-nav {
+  display: flex;
+  gap: 18px;
+  font-size: 13px;
+}
+
+.site-nav a {
+  color: #c9c4b9;
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  color: #fff;
+}
+
+.site-main {
+  max-width: 1180px;
+  margin: 0 auto;
+  padding: 0 24px 40px;
+}
+
+.hero {
+  padding: 72px 0 40px;
+  text-align: center;
+}
+
+.hero-kicker {
+  margin: 0 0 10px;
+  font-size: 11px;
+  letter-spacing: 0.26em;
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.hero h1 {
+  margin: 0;
+  font-size: clamp(34px, 6vw, 62px);
+  line-height: 1.16;
+  letter-spacing: 0.01em;
+}
+
+.hero-lede {
+  max-width: 640px;
+  margin: 18px auto 0;
+  color: var(--muted);
+  font-size: 16px;
+}
+
+.hero-chips {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.hero-chips span {
+  font-size: 12px;
+  padding: 4px 12px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: #fff;
+  color: var(--muted);
+}
+
+.site-section {
+  padding: 26px 0 8px;
+  border-top: 1px solid var(--line);
+}
+
+.site-section-head {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.sec-num {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+}
+
+.site-section-head h2 {
+  margin: 0;
+  font-size: 24px;
+}
+
+.site-section-head p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+
+.site-app {
+  background: #fbfaf5;
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  padding: 18px 20px 22px;
+}
+
+.site-howto {
+  margin-top: 26px;
+}
+
+.howto-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 10px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  counter-reset: howto;
+}
+
+.howto-list li {
+  counter-increment: howto;
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.howto-list li::before {
+  content: "0" counter(howto);
+  display: block;
+  font-size: 11px;
+  font-weight: 700;
+  color: var(--accent);
+  letter-spacing: 0.08em;
+  margin-bottom: 2px;
+}
+
+.howto-list b {
+  display: block;
+  font-size: 14px;
+}
+
+.howto-list span {
+  display: block;
+  margin-top: 3px;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.site-footer {
+  border-top: 1px solid var(--line);
+  padding: 20px 24px 30px;
+  text-align: center;
+  color: var(--muted);
+  font-size: 12px;
+}
+
+.site-footer p {
+  margin: 4px 0;
+}
+
+.site-footer-sub {
+  opacity: 0.8;
+}
+
+@media (max-width: 720px) {
+  .site-header {
+    padding: 10px 14px;
+  }
+  .site-nav {
+    display: none;
+  }
+  .site-main {
+    padding: 0 12px 30px;
+  }
+  .hero {
+    padding: 40px 0 24px;
+  }
+  .site-section-head {
+    flex-wrap: wrap;
+  }
+}
